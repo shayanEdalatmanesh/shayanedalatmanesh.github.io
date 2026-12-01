@@ -121,29 +121,29 @@
                     <figcaption>Example simulated STM image (second row, middle panel) of a graphene nanoribbon.</figcaption>
                 </figure>
             </article>
-            
+
             <article class="project" id="ald">
-            <div class="project-card">
-                
-  <h3>Atomic layer deposition (MACE vs. VASP)</h3>
-<dt>Question</dt><dd>Can a universal ML potential screen ALD precursors?</dd>
-  <p>High-throughput screening of five ALD precursors (TMA, AlCl₃, TiCl₄, ZrCl₄, HfCl₄) on
-  hydroxylated Al₂O₃ and Cu(111): 300 MACE-MP-0 relaxations validated with ~100 VASP calculations.</p>
-  <ul>
-    <li><strong>Oxide:</strong> the MLIP ranks adsorption almost exactly like DFT (Spearman 0.98, MAE 0.17 eV)</li>
-    <li><strong>Metal:</strong> it overbinds on Cu by ~1.3 eV and gets AlCl₃'s oxide/metal preference backwards</li>
-    <li><strong>Validation:</strong> caught a 2.3 eV reference-slab artefact that had reversed the selectivity conclusion</li>
-  </ul>
-  <p class="tags">MACE · VASP · atomate2 · custodian · ASE · pymatgen · Slurm/HPC</p>
-  <a href="https://github.com/shayanEdalatmanesh/ald">Code</a>
-</div>
-                                <figure>
-                    <a href="projects/ald/parity.pdf"> 
-                    <img src="projects/ald/parity.pdf" alt="" onerror="this.closest('figure').remove()"></a>
-                    <figcaption>MACE-MP-0 versus DFT adsorption energies at identical geometries.</figcaption>
+                <div>
+                    <h3>Atomic Layer Deposition </h3>
+                    <p class="tagline">MACE-MP-0 versus DFT for atomic layer deposition chemistry on an oxide and a metal.</p>
+                    <dl class="facts">
+                        <dt>Question</dt><dd>Is a universal machine-learned potential accurate enough to rank ALD precursor adsorption and oxide/metal selectivity without running DFT on everything?</dd>
+                        <dt>Approach</dt><dd>Five precursors (TMA, AlCl₃, TiCl₄, ZrCl₄, HfCl₄) on hydroxylated Al₂O₃(0001) and Cu(111): 300 MACE-MP-0 relaxations, validated with ~100 VASP calculations run through atomate2 and custodian on HPC.</dd>
+                        <dt>Result</dt><dd>On the oxide the MLIP ranks adsorption almost exactly like DFT (Spearman 0.98, MAE 0.17 eV). On Cu it overbinds by ~1.3 eV and reverses AlCl₃&rsquo;s oxide/metal preference. Validation also caught a 2.3 eV reference-slab artefact that had flipped the selectivity conclusion.</dd>
+                    </dl>
+                    <ul class="tags">
+                        <li>MACE</li><li>VASP</li><li>atomate2</li><li>ASE</li><li>pymatgen</li><li>HPC</li>
+                    </ul>
+                    <ul class="links">
+                        <li><a href="https://github.com/shayanEdalatmanesh/ald">Code &amp; data</a></li>
+                    </ul>
+                </div>
+                <figure>
+                    <a href="projects/ald/parity.pdf"><img src="projects/ald/parity.png" alt="Parity plot of MLIP versus DFT adsorption energies: points follow the diagonal on Al2O3 but sit about 1.3 eV above it on Cu(111)" onerror="this.closest('figure').remove()"></a>
+                    <figcaption>MACE-MP-0 versus DFT adsorption energies at identical geometries: accurate on Al₂O₃, overbinding on Cu(111).</figcaption>
                 </figure>
             </article>
-            
+                            
             <article class="project" id="nh-ssh">
                 <div>
                     <h3>Non-Hermitian SSH chain</h3>
