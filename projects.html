@@ -121,7 +121,27 @@
                     <figcaption>Example simulated STM image (second row, middle panel) of a graphene nanoribbon.</figcaption>
                 </figure>
             </article>
-
+            
+            <article class="project" id="ald">
+            <div class="project-card">
+  <h3>Can a universal ML potential screen ALD precursors?</h3>
+  <p>High-throughput screening of five ALD precursors (TMA, AlCl₃, TiCl₄, ZrCl₄, HfCl₄) on
+  hydroxylated Al₂O₃ and Cu(111): 300 MACE-MP-0 relaxations validated with ~100 VASP calculations.</p>
+  <ul>
+    <li><strong>Oxide:</strong> the MLIP ranks adsorption almost exactly like DFT (Spearman 0.98, MAE 0.17 eV)</li>
+    <li><strong>Metal:</strong> it overbinds on Cu by ~1.3 eV and gets AlCl₃'s oxide/metal preference backwards</li>
+    <li><strong>Validation:</strong> caught a 2.3 eV reference-slab artefact that had reversed the selectivity conclusion</li>
+  </ul>
+  <p class="tags">MACE · VASP · atomate2 · custodian · ASE · pymatgen · Slurm/HPC</p>
+  <a href="https://github.com/shayanEdalatmanesh/ald">Code</a>
+</div>
+                                <figure>
+                    <a href="projects/ald/parity.pdf"> 
+                    <img src="projects/ald/parity.pdf" alt="" onerror="this.closest('figure').remove()"></a>
+                    <figcaption>MACE-MP-0 versus DFT adsorption energies at identical geometries.</figcaption>
+                </figure>
+            </article>
+            
             <article class="project" id="nh-ssh">
                 <div>
                     <h3>Non-Hermitian SSH chain</h3>
